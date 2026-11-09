@@ -2,7 +2,7 @@
 
 A small TypeScript parser for Splunk-style relative time expressions such as `now()+1d+3h`, plus a React page for trying it out.
 
-**Live demo:** https://baithek.com/splunk-assesment/
+**Live demo:** <a href="https://baithek.com/splunk-assesment/" target="_blank" rel="noopener noreferrer">https://baithek.com/splunk-assesment/</a>
 
 ```ts
 import { parse } from "./src/lib/parse";
@@ -25,7 +25,7 @@ npm run preview    # serve the production build
 
 ## Test it in the UI
 
-You can check the parser without running any code. Open the live demo (https://baithek.com/splunk-assesment/), or run `npm run dev` and open http://localhost:5173.
+You can check the parser without running any code. Open the live demo (<a href="https://baithek.com/splunk-assesment/" target="_blank" rel="noopener noreferrer">https://baithek.com/splunk-assesment/</a>), or run `npm run dev` and open http://localhost:5173.
 
 ### 1. Check the built-in tests
 
